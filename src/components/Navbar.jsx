@@ -30,10 +30,10 @@ export default function Navbar() {
   ]
 
   return (
-    <header className="fixed left-0 right-0 top-0 z-50 bg-transparent">
+    <header className=" absolute left-0 right-0 top-0 z-50 bg-transparent">
       <div className="px-4 sm:px-6 lg:px-10 relative">
         {/* ✅ White curved background with lower z-index */}
-        <div className="absolute top-0 right-0 h-[90px] w-[190px] rounded-bl-[56px] bg-[#f7f7ed] z-0" />
+        <div className="absolute top-0 right-0 h-[80px] w-[190px] rounded-bl-[56px] bg-[#f7f7ed] z-0" />
 
         {/* ✅ Navbar content */}
         <div className="flex h-16 items-center justify-between text-white relative z-10">
@@ -128,7 +128,7 @@ export default function Navbar() {
                 <p className="text-sm font-semibold">+263 456 891 45</p>
               </div>
             </div>
-            <button className="inline-flex h-10 w-10 items-center justify-center rounded-full text-green-900 shadow-lg shadow-black/10 transition-transform hover:-translate-y-0.5">
+            <button className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-green-900 shadow-lg shadow-black/10 transition-transform hover:-translate-y-0.5">
               <FiSearch size={16} aria-hidden />
               <span className="sr-only">Search</span>
             </button>
@@ -146,6 +146,7 @@ export default function Navbar() {
     </header>
   )
 }
+
 
 
 
